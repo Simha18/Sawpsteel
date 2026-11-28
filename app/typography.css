@@ -1,0 +1,74 @@
+/* Slightly larger type for easier reading across the site. */
+body{font-size:16px}
+.topline{font-size:12px}
+.nav,.nav-group summary{font-size:14px}
+.nav-menu a{font-size:13px}
+.hero-lead{font-size:16px}
+.hero-proof strong{font-size:12px}
+.hero-proof small{font-size:11px}
+.hero-bottom .wrap{font-size:11px}
+.section-head>p{font-size:14px}
+.product-kicker{font-size:9px}
+.product-info>p:not(.product-kicker){font-size:12px}
+.card-link,.card-quote{font-size:11px}
+.spec-note{font-size:12px}
+.page-hero-description{font-size:15px}
+.detail-lead{font-size:15px}
+.spec-row{font-size:13px}
+.content-lead{font-size:15px}
+.story-copy p,.policy-copy p{font-size:14px}
+.timeline p,.initiative-grid p,.equipment-grid p{font-size:12px}
+.footer-col{font-size:11px}
+.footer-col strong{font-size:11px}
+.quote-form label{font-size:11px}
+@media(max-width:700px){.topline{font-size:10px}.nav-group summary{font-size:14px}.hero-lead{font-size:14px}.hero-bottom .wrap{font-size:8px}.page-hero-description{font-size:13px}}
+
+/* Second readability pass: lift supporting copy across every route. */
+body{font-size:17px}
+.topline{font-size:13px}
+.nav,.nav-group summary{font-size:15px}
+.nav-menu a{font-size:14px}
+.nav-cta,.button{font-size:13px}
+.text-link{font-size:13px}
+.eyebrow{font-size:11px}
+.hero-lead{font-size:17px}
+.hero-proof strong{font-size:13px}
+.hero-proof small{font-size:12px}
+.hero-bottom .wrap{font-size:12px}
+.section-head>p{font-size:15px}
+.product-kicker{font-size:10px}
+.product-info h3{font-size:20px}
+.product-info>p:not(.product-kicker){font-size:13px}
+.card-link,.card-quote{font-size:12px}
+.spec-note{font-size:13px}
+.breadcrumbs{font-size:11px}
+.page-hero-description{font-size:16px}
+.detail-lead{font-size:16px}
+.spec-row{font-size:14px}
+.spec-row strong{font-size:13px}
+.content-lead{font-size:16px}
+.story-copy p,.policy-copy p{font-size:15px}
+.timeline p,.initiative-grid p,.equipment-grid p{font-size:13px}
+.leader-card>p:last-child{font-size:12px}
+.contact-copy>p:not(.eyebrow){font-size:14px}
+.contact-method a{font-size:14px}
+.contact-address p{font-size:12px}
+.quote-form label{font-size:12px}
+.quote-form input,.quote-form select,.quote-form textarea{font-size:12px}
+.form-foot{font-size:10px}
+.footer-col,.footer-col strong{font-size:12px}
+.footer-bottom{font-size:10px}
+.quality-list strong{font-size:16px}
+.quality-list small{font-size:11px}
+.application-disclaimer{font-size:11px}
+.certificate-panel p:not(.eyebrow),.brochure-copy>p{font-size:13px}
+@media(max-width:700px){.topline{font-size:11px}.nav-group summary{font-size:15px}.nav-menu a{font-size:14px}.hero-lead{font-size:15px}.hero-bottom .wrap{font-size:9px}.section-head>p{font-size:13px}.product-info h3{font-size:17px}.product-info>p:not(.product-kicker){font-size:12px}.page-hero-description{font-size:14px}.footer-bottom{font-size:9px}}
+
+.nav-group summary{display:flex;align-items:center;gap:7px;line-height:1.2}
+.nav-chevron{width:10px;height:7px;flex:none;fill:none;stroke:var(--gold-2);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transform:translateY(-2px);transition:transform .18s ease}
+.nav-group[open] .nav-chevron{transform:translateY(-2px) rotate(180deg)}
+.nav-group summary:hover .nav-chevron{stroke:#fff}
+.nav-menu a{font-size:15px}
+.nav-cta,.button{font-size:14px}
+.card-link,.card-quote{font-size:13px}
+@media(max-width:700px){.nav-group summary{display:flex;align-items:center}.nav-menu a{font-size:15px}.nav-cta,.button{font-size:14px}}
