@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 112" role="img" aria-labelledby="title">
   <title id="title">SAWP Steel Limited</title>
-  <circle cx="55" cy="56" r="48" fill="#132633" stroke="#e2a64a" stroke-width="2"/>
+  <circle cx="55" cy="56" r="48" fill="#132633" stroke="#438fd2" stroke-width="2"/>
   <circle cx="55" cy="56" r="39" fill="none" stroke="#66747b" stroke-width="1"/>
   <path d="M31 31h47L47 55h31L32 81h47" fill="none" stroke="#f4f5f1" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
-  <path d="M32 31v50" stroke="#e2a64a" stroke-width="3"/>
+  <path d="M32 31v50" stroke="#438fd2" stroke-width="3"/>
   <text x="122" y="55" fill="#f7f7f4" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="700" letter-spacing="1.6">SAWP</text>
-  <text x="246" y="55" fill="#e2a64a" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="500" letter-spacing="1">STEEL</text>
+  <text x="246" y="55" fill="#91c9f4" font-family="Arial,Helvetica,sans-serif" font-size="37" font-weight="500" letter-spacing="1">STEEL</text>
   <path d="M124 68h272" stroke="#718087" stroke-width="1"/>
   <text x="125" y="88" fill="#bbc5c9" font-family="Arial,Helvetica,sans-serif" font-size="11" font-weight="600" letter-spacing="5.6">LIMITED</text>
 </svg>

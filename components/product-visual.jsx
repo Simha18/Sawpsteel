@@ -1,9 +1,11 @@
+import Image from 'next/image';
+
 export default function ProductVisual({ product, large = false }) {
   return (
-    <div className={`product-visual ${product.visual}${large ? ' product-visual-large' : ''}`} aria-hidden="true">
+    <div className={`product-visual ${product.visual}${large ? ' product-visual-large' : ''}`}>
+      <Image src={product.image} alt={product.imageAlt} fill sizes={large ? '(max-width: 700px) 100vw, 50vw' : '(max-width: 700px) 50vw, 25vw'} className="product-photo" />
       <span className="product-number">{product.number}</span>
-      {product.rings ? <div className={`wire-rings ${product.rings}`}>{[1, 2, 3, 4].map((ring) => <i key={ring} />)}</div> : <div className="nail-art">{[1, 2, 3, 4, 5].map((nail) => <i key={nail} />)}</div>}
-      <span className="visual-label">{product.label}</span>
+      <span className="visual-label">{product.label || product.name}</span>
     </div>
   );
 }

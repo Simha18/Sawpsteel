@@ -29,6 +29,7 @@ app/                 Route pages, layouts, metadata, sitemap and robots routes
   contact/            Sales contact and quote enquiry
 components/          Shared navigation, footer, page hero, product and form components
 lib/                  Shared product/company content and SEO helpers
+public/images/        SAWP Steel product and industrial photos used throughout the site
 ```
 
 ## Page routes
@@ -55,6 +56,8 @@ lib/                  Shared product/company content and SEO helpers
 - Each route defines its own title, description, canonical URL and social metadata.
 - `app/sitemap.js`, `app/robots.js` and `app/icon.svg` provide crawler and browser assets.
 - Product detail pages include Product structured data; the home page includes Organization structured data.
+- The home page product explorer filters products by buyer segment; product pages include expandable FAQs.
+- Product photography is served locally from `public/images`, so image rendering does not depend on the old site being online.
 - Contact-form requests use a `mailto:` handoff to `info@sawpsteel.com`. A server-side submission endpoint is not configured.
 - The brochure currently links to the PDF published on the existing sawpsteel.com site. Certificate image files were not available in this project, so that page asks visitors to request the current documents.
 

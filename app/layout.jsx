@@ -1,4 +1,5 @@
 import './globals.css';
+import './blue-theme.css';
 import SiteShell from '../components/site-shell';
 
 const siteUrl = 'https://sawpsteel.com';
