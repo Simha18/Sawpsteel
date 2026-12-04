@@ -8,8 +8,10 @@
   <g aria-label="Vizag Profiles Group emblem">
     <circle cx="145" cy="101" r="60" fill="url(#groupBlue)"/>
     <g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter">
-      <path d="M 101 71 H 189 L 145 121 Z"/>
-      <path d="M 145 72 V 151"/>
+      <path d="M 101 71 H 189"/>
+      <path d="M 101 71 L 145 151"/>
+      <path d="M 145 71 V 151"/>
+      <path d="M 145 106 L 189 71"/>
       <path d="M 101 151 H 189"/>
     </g>
     <text x="145" y="185" text-anchor="middle" fill="#0874B8" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="1.1">VIZAG PROFILES GROUP</text>
