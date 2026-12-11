@@ -31,7 +31,6 @@ export default function SiteHeader() {
 
   return (
     <>
-      <div className="topline"><div className="wrap topline-inner"><span>Steel wire products for industry and construction</span><a href="mailto:info@sawpsteel.com">info@sawpsteel.com <span aria-hidden="true">↗</span></a></div></div>
       <header className="header">
         <div className="wrap nav-wrap">
           <BrandLogo />
